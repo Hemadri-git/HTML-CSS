@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+
+        body{
+            height: 3000px;
+        }
+
+        .main{
+            position: fixed;
+            top: 0;
+            right: 0;
+            left: 0;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+           
+            background-color: rgb(251, 244, 244);
+             padding-top: 20px;
+            padding-left: 20px;
+            padding-right: 20px;
+            padding-bottom: 20px;
+        }
+
+        img{
+            height: 50px;
+            width: 50px;
+            object-fit: cover;
+            margin-right: 10px;
+            border-radius: 25px;
+        }
+        
+        .left{
+            display: flex;
+            flex-direction: row;
+            align-items: center;
+            margin-left: 10px ;
+        }
+
+        .frd{
+            color: white;
+            background-color: darkblue;
+            font-weight: bold;
+            padding: 10px 20px;
+            
+
+        }
+        .msg{
+             color: white;
+            background-color: gray;
+            font-weight: bold;
+            padding: 10px 20px;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="main">
+        <div class="left">
+            <img src="/ImageAndTextbox/cat.jpg" alt="">
+            <p class="name">Oliver Cat</p>
+        </div>
+        <div class="right">
+            <button class="frd">add friend</button>
+            <button class="msg">message</button>
+        </div>
+    </div>
+</body>
+</html>

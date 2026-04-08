@@ -1,0 +1,16 @@
+
+.flexbox{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border: solid grey 1px;
+    height: 50px;
+align-items: center;
+}
+
+
+
+.lll{
+ background-color: aqua;
+ color: wheat;
+}

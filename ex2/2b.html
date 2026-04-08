@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+< lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+     <style>
+        
+        .amazon-link{
+            color: green;
+        }
+
+        .amazon-link:hover{
+            color: black;
+        }
+
+        .amazon-link:active{
+            opacity: 0.5;
+        }
+
+        #product{
+            font-size: 30px;
+            font-weight: bolder;
+        }
+
+
+        .price{
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+
+        }
+
+        .delivery{
+            font-size: 20px;
+        }
+
+
+        .cart{
+            background-color: rgb(235, 210, 49);
+            border: none;
+            height: 30px;
+            width: 120px;
+            border-radius: 15px;
+            transition: box-shadow 0.50s, background-color 1s;
+
+        }
+
+        .cart:hover{
+             background-color: rgba(235, 210, 49, 0.7);
+             box-shadow: 10px 2px 2px rgb(37, 37, 8);
+        }
+
+        .cart:active{
+             background-color: rgba(235, 210, 49, 0.5);
+        }
+
+        .buynow{
+            background-color: orange;
+            border: none;
+            height: 30px;
+            width: 120px;
+            border-radius: 15px;
+        }
+
+        .buynow:hover{
+            opacity: 0.8;
+        }
+
+        .buynow:active{
+            opacity: 0.4;
+        }
+
+      
+
+     </style>
+
+
+    <a class="amazon-link" href="https://www.amazon.com" target="_blank">
+        Back to Amazon
+    </a>
+</br>
+
+     <p id="product">Nike Black Running Shoes</p>
+    
+     <p class="price"> $39 - in Stocks</p>
+
+     <p class="delivery">Free Delivery tomorrow</p>
+
+     <button class="cart">
+        Add to cart
+     </button>
+
+     <button class="buynow">
+        Buy  now
+     </button>
+    </br>
+    
+     
+</body>
+</html>

@@ -1,0 +1,63 @@
+/* GRID LAYOUT */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+.profile {
+  width: 300px;
+  box-shadow: 0 0 5px gray;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: white;
+}
+
+/* IMAGE */
+img {
+  width: 300px;
+    height: 300px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+/* NAME */
+.name {
+  font-size: 18px;
+  margin: 8px;
+  font-weight: bold;
+}
+
+/* MUTUAL TEXT / DESCRIPTION */
+.mt {
+  color: gray;
+  margin: 0 8px 10px;
+  font-size: 14px;
+}
+
+/* BUTTON */
+button {
+  background-color: rgb(24, 119, 242);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  font-size: 16px;
+  margin: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: rgb(20, 100, 210);
+}
+
+/* MOBILE TWEAK */
+@media screen and (max-width: 500px) {
+  button {
+    width: 90%;
+    display: block;
+    margin: 10px auto;
+  }
+}

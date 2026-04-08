@@ -1,0 +1,75 @@
+p {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.tahoma {
+  font-family: tahoma;
+  font-weight: bold;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.arial {
+  font-family: arial;
+  font-size: 25px;
+  font-weight: bold;
+}
+
+.sale {
+  font-style: italic;
+  color: red;
+  font-size: 20px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.verdana {
+  font-family: verdana;
+  font-weight: bold;
+  font-size: 30px;
+  margin-bottom: 5px;
+}
+.tittle {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  color: gray;
+  margin-bottom: 20px;
+}
+.description {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  margin-bottom: 19px;
+}
+.start-button {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  background-color: green;
+  color: white;
+  border: none;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-bottom: 10px;
+  padding-top: 10px;
+  border-radius: 7px;
+}
+
+.shopping {
+  font-family: arial;
+  font-weight: bold;
+  font-size: 30px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.note {
+  text-align: center;
+  font-family: arial;
+  margin-bottom: 20px;
+}
+
+.link {
+  color: blue;
+  text-align: center;
+  cursor: pointer;
+}
+
+.link:hover {
+  opacity: 0.6;
+}

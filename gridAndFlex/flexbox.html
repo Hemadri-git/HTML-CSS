@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .f1 {
+            display: flex;
+            flex-direction: row;
+        }
+
+        .f2 {
+            margin-top: 20px;
+            display: flex;
+            flex-direction: row;
+            margin-bottom: 20px;
+        }
+
+        .f3{
+            border: solid red;
+            display: flex;
+            flex-direction: row;
+             justify-content: space-between; 
+            height: 40px;
+            align-items:center;
+            padding: 9px;
+        }
+
+        .f4{
+            display: flex;
+            flex-direction: row;
+            margin-top: 30px;
+            border: solid gray 1.4px;
+            height: 50px;
+            align-items: center;
+            justify-content: space-between;
+
+
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="f1">
+        <div style="background-color: lightblue; width: 200px;">
+            200px
+        </div>
+        <div style="background-color: lightcoral; width: 76px;">
+            75px
+        </div>
+    </div>
+
+
+    <div class="f2">
+        <div style="background-color: lightblue; width: 50px;">
+            200px
+        </div>
+        <div style="background-color: lightcoral; flex: 1;">
+            75px
+        </div>
+        <div style="background-color: lightblue; width: 70px;">
+            200px
+        </div>
+    </div>
+
+    <div class="f3">
+        <div style="background-color: lightblue; width: 50px;">
+            200px
+        </div>
+        <div style="background-color: lightcoral; width: 50px;">
+            75px
+        </div>
+        <div style="background-color: lightblue; width: 50px;">
+            200px
+        </div>
+        <div style="background-color: lightcoral; width: 50px;">
+            75px
+        </div>
+    </div>
+
+      <div class="f4">
+        <div style="background-color: rgb(82, 177, 34);">
+            item1
+        </div>
+        <div style="background-color: lightcoral;">
+            item2
+        </div>
+    </div>
+
+</body>
+
+</html>

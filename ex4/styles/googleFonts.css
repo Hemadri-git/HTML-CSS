@@ -1,0 +1,16 @@
+
+.title{
+    font-family: Montserrat;
+    font-size: 70px;
+    font-weight: 500;
+    margin-bottom: 0%;
+}
+    
+.info{
+    font-family: Montserrat;
+}
+.sub{
+    color: violet;
+    text-decoration: underline;
+    cursor: pointer;
+}
